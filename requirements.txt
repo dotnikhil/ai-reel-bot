@@ -1,0 +1,6 @@
+requests
+edge-tts
+openai-whisper
+moviepy
+pydub
+python-dotenv
